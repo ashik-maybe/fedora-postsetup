@@ -33,6 +33,7 @@ DNF, upgrades the system, and cleans up.
 | `add_gnome-extensions.sh` | Install 3 GNOME Shell extensions | GNOME, `sudo` for dnf |
 | `remove-gnome-packages.sh` | Remove unused GNOME packages (keeps Papers/Loupe/Showtime/Decibels). Destructive. | `sudo` |
 | `remove-kde-packages.sh` | Remove unused KDE packages (keeps Okular/Gwenview/Dragon/Elisa). Destructive. | `sudo` |
+| `remove-xfce-packages.sh` | Remove unused Xfce packages (keeps Atril/Ristretto/Parole/Mousepad/Galculator). Destructive. | `sudo` |
 | `scripts/setup-virtualization.sh` | Install Virt-Manager and KVM. Use `--remove` to remove. | `sudo` |
 | `scripts/setup-cloudflare-warp-wireguard.sh` | Install Cloudflare WARP. Use `--remove` to remove. | `sudo` |
 | `scripts/setup-appimage-manager.sh` | Install Gear Lever and FUSE support | `sudo` for dnf |
@@ -68,5 +69,6 @@ No scripts install this tool. Download it by hand. Put it in `~/bin`.
 - Scripts target Fedora 44 and newer. `ultramarine-postinstall.sh` targets Ultramarine Linux.
 - `remove-gnome-packages.sh` deletes packages. Run `--dry-run` first. Use `--purge-firefox-data` to also remove Firefox profile data (`~/.mozilla`, `~/.cache/mozilla`).
 - `remove-kde-packages.sh` deletes packages. Run `--dry-run` first. Use `--purge-firefox-data` to also remove Firefox profile data (`~/.mozilla`, `~/.cache/mozilla`).
+- `remove-xfce-packages.sh` deletes packages. Run `--dry-run` first. Use `--purge-firefox-data` to also remove Firefox profile data (`~/.mozilla`, `~/.cache/mozilla`).
 - `add_gnome-extensions.sh` installs extensions. It does not enable them.
   Enable them in the Extensions app.
