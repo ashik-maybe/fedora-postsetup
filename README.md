@@ -1,21 +1,34 @@
 # Fedora Post-Install Scripts
 
-Install baseline software on Fedora 44+. Scripts work on GNOME and Wayland.
+Post-install scripts for Fedora 44+ and Ultramarine Linux. Scripts work on
+GNOME and Wayland.
 
 ## Install
 
     git clone https://github.com/ashik-maybe/fedora-postsetup.git --depth=1
     cd fedora-postsetup
+
+On stock Fedora, run:
+
     sudo ./fedora-postinstall.sh
 
-`fedora-postinstall.sh` enables RPM Fusion and Flathub. It installs
-multimedia codecs. It optimizes DNF. Run it first.
+On Ultramarine Linux, run:
+
+    sudo ./ultramarine-postinstall.sh
+
+`fedora-postinstall.sh` is for stock Fedora only. It enables RPM Fusion and
+Flathub. It installs multimedia codecs. It optimizes DNF. Run it first.
+
+`ultramarine-postinstall.sh` is for Ultramarine Linux only. Ultramarine
+already includes RPM Fusion, Flathub, and multimedia codecs, so it only tunes
+DNF, upgrades the system, and cleans up.
 
 ## Scripts
 
 | Script | Purpose | Needs |
 | --- | --- | --- |
-| `fedora-postinstall.sh` | Baseline setup, codecs, RPM Fusion | root |
+| `fedora-postinstall.sh` | Baseline setup, codecs, RPM Fusion (stock Fedora) | root |
+| `ultramarine-postinstall.sh` | Baseline DNF tune, update, cleanup (Ultramarine) | root |
 | `setup-intel-drivers.sh` | Intel VA-API, OpenCL, Vulkan, thermald | root |
 | `add_gnome-extensions.sh` | Install 3 GNOME Shell extensions | GNOME, `sudo` for dnf |
 | `remove-gnome-packages.sh` | Remove unused GNOME packages. Destructive. | `sudo` |
@@ -51,7 +64,7 @@ No scripts install this tool. Download it by hand. Put it in `~/bin`.
 
 ## Notes
 
-- Scripts target Fedora 44 and newer.
+- Scripts target Fedora 44 and newer. `ultramarine-postinstall.sh` targets Ultramarine Linux.
 - `remove-gnome-packages.sh` deletes packages. Run `--dry-run` first.
 - `add_gnome-extensions.sh` installs extensions. It does not enable them.
   Enable them in the Extensions app.
