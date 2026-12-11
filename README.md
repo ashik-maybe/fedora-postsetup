@@ -37,6 +37,7 @@ DNF, upgrades the system, and cleans up.
 | `scripts/setup-virtualization.sh` | Install Virt-Manager and KVM. Use `--remove` to remove. | `sudo` |
 | `scripts/setup-cloudflare-warp-wireguard.sh` | Install Cloudflare WARP. Use `--remove` to remove. | `sudo` |
 | `scripts/setup-appimage-manager.sh` | Install Gear Lever and FUSE support | `sudo` for dnf |
+| `scripts/setup-xfce-laptop.sh` | Xfce laptop display/power/touchpad setup (generic). Use `--dry-run`; `--profile`/`--power`/`--gestures` flags. | `sudo` only for power/gestures |
 | `scripts/browsers/install-brave-browser.sh` | Install Brave Browser | `sudo` for dnf |
 | `scripts/browsers/install-google-chrome.sh` | Install Google Chrome | `sudo` for dnf |
 | `scripts/tools/setup-git-config.sh` | Install Git, SSH key, and commit signing | user (sudo only if git is missing) |
